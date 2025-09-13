@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        div{
+            background-color: rgb(8, 228, 253);
+        }
+        #container a{
+            color: greenyellow;
+            text-decoration: none;
+            background-color:whitesmoke;
+            display: inline-block;
+            width: 70px;
+            height: 40px;
+            text-align: center;
+            margin: 5px;
+            border-radius: 10px;
+        }
+        #container a:hover{
+            background-color: blue;
+            color: black;
+            box-shadow: 0px 0px 50px (0,0,0,0.5);
+            transition:background 0.2s;
+        }
+        body{
+            margin: 5;
+            padding: 10;
+        }
+        header{
+            background-color: rgb(110, 106, 106);
+            text-align: center;
+            color:black;
+            padding: 10px;
+        }
+        .products{
+            padding: 50px;
+            text-align: center;
+        }
+        .product{
+            display: inline-block;
+            margin: 10px;
+            padding: 20px;
+            width: 200px;
+            background-color: rgb(9, 236, 252);
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 20px;
+            box-shadow: 0px 0px 50px;
+            vertical-align: 50px;
+         }
+         .product img{
+            width: 70%;
+            height: 5%;
+            border-radius:20px ;
+         }
+         .product h3{
+            margin: 5px;
+         }
+         .product p{
+            color: rgb(243, 8, 8);
+         }
+         .product button{
+            display: block;
+            width: 100%;
+            border: 200px;
+            color: rgb(9, 13, 238);
+            border: none;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+        .product button:hover{
+            color: rgb(245, 3, 3);
+        }
+
+    </style>
+</head>
+<body>
+    <div id="Container">
+        <a href="">Home</a>
+        <a href="">About us</a>
+        <a href="">Contact</a>
+        <a href="">Gallery</a>
+    </div>
+    <header>
+        <h1>My Product Store</h1>
+        <section class="products">
+            <div class="product">
+            <img src="https://picsum.photos/id/40/200/300"alt="product 1">
+            <h3>product 1</h3>
+            <p>$.1500</p>
+            <button>Add TO Cart</button>
+            </div>
+             <div class="product">
+            <img src="https://picsum.photos/id/43/200/300"alt="product 1">
+            <h3>product 2</h3>
+            <p>$.2500</p>
+            <button>Add TO Cart</button>
+            </div>
+             <div class="product">
+            <img src="https://picsum.photos/id/46/200/300"alt="product 1">
+            <h3>product 3</h3>
+            <p>$.3500</p>
+            <button>Add TO Cart</button>
+            </div>
+             <div class="product">
+            <img src="https://picsum.photos/id/48/200/300"alt="product 1">
+            <h3>product 4</h3>
+            <p>$.4500</p>
+            <button>Add TO Cart</button>
+            </div>
+        </section>
+    </header>
+</body>
+</html>
